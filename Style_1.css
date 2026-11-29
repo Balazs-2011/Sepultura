@@ -1,45 +1,47 @@
-body{
+body {
     margin-right: 3%;
     margin-left: 3%;
-    background-color:rgb(104, 37, 37);
+    background-color: rgb(104, 37, 37);
     color: rgb(237, 150, 150);
     max-width: 2000px;
     margin: auto;
 }
 
-h1,h2{
+h1,
+h2 {
     text-decoration: underline;
     color: lightgreen;
     font-weight: bold;
 }
 
-p{
-    text-align:justify;
-   
+p {
+    text-align: justify;
+    padding-left: 2px;
+
 }
 
-#Logó{
-    margin:auto;
-    display:block;
+#Logó {
+    margin: auto;
+    display: block;
     width: 700px;
 }
 
 
-li{
-    margin-left: 5px ;
+li {
+    margin-left: 5px;
 }
 
 ul.menu {
     margin: 0;
     padding: 10px;
-    background-color:rgb(36, 24, 24);
+    background-color: rgb(36, 24, 24);
     overflow: auto;
     color: white;
     border: 4px solid black;
     border-radius: 15px;
 }
 
-.menu li{
+.menu li {
     float: left;
     list-style-type: none;
     margin: 0;
@@ -47,13 +49,12 @@ ul.menu {
     cursor: pointer;
 }
 
-.menu li:hover{
+.menu li:hover {
     color: crimson;
-    transform: scale(1.1,1.1
-    );
+    transform: scale(1.1, 1.1);
 }
 
-#eredeti_tagok{
+#eredeti_tagok {
     float: right;
     margin: 20px;
     width: 350px;
@@ -63,76 +64,76 @@ ul.menu {
     border-radius: 15px;
 }
 
- .menu a{
+.menu a {
     color: white;
+    padding-right: 15px;
 }
 
-a{
+a {
     color: lightgreen;
 }
 
-#A_Sepultura_zenekar{
+#A_Sepultura_zenekar {
     border: 2px solid rgb(36, 24, 24);
     border-radius: 15px;
     margin-top: 30px;
-    padding:10px 60px 10px 60px;
-    background-color:rgb(101, 70, 70);
-    display: block;
-    box-shadow: 5px 5px 7px rgb(36, 24, 24)
-
-}
-
-#Történelme{
-    border: 2px solid rgb(36, 24, 24);
-    border-radius: 15px;
-    margin-top: 30px;
-    padding:10px 60px 10px 60px;
-    background-color:rgb(101, 70, 70);
+    padding: 10px 60px 10px 60px;
+    background-color: rgb(101, 70, 70);
     display: block;
     box-shadow: 5px 5px 7px rgb(36, 24, 24)
 }
 
-#Felemelkedés{
+#Történelme {
     border: 2px solid rgb(36, 24, 24);
     border-radius: 15px;
     margin-top: 30px;
-    padding:10px 60px 10px 60px;
-    background-color:rgb(101, 70, 70);
+    padding: 10px 60px 10px 60px;
+    background-color: rgb(101, 70, 70);
     display: block;
     box-shadow: 5px 5px 7px rgb(36, 24, 24)
 }
 
-#Zenei_kiserletek{
+#Felemelkedés {
     border: 2px solid rgb(36, 24, 24);
     border-radius: 15px;
     margin-top: 30px;
-    padding:10px 60px 10px 60px;
-    background-color:rgb(101, 70, 70);
+    padding: 10px 60px 10px 60px;
+    background-color: rgb(101, 70, 70);
     display: block;
     box-shadow: 5px 5px 7px rgb(36, 24, 24)
 }
 
-#kaosz_es_ujrakezdes{
+#Zenei_kiserletek {
     border: 2px solid rgb(36, 24, 24);
     border-radius: 15px;
     margin-top: 30px;
-    padding:10px 60px 10px 60px;
-    background-color:rgb(101, 70, 70);
+    padding: 10px 60px 10px 60px;
+    background-color: rgb(101, 70, 70);
     display: block;
     box-shadow: 5px 5px 7px rgb(36, 24, 24)
 }
 
-#tuleles{
+#kaosz_es_ujrakezdes {
     border: 2px solid rgb(36, 24, 24);
     border-radius: 15px;
     margin-top: 30px;
-    padding:10px 60px 10px 60px;
-    background-color:rgb(101, 70, 70);
+    padding: 10px 60px 10px 60px;
+    background-color: rgb(101, 70, 70);
     display: block;
     box-shadow: 5px 5px 7px rgb(36, 24, 24)
 }
 
-#Max_es_Igor{
+#tuleles {
+    border: 2px solid rgb(36, 24, 24);
+    border-radius: 15px;
+    margin-top: 30px;
+    padding: 10px 60px 10px 60px;
+    background-color: rgb(101, 70, 70);
+    display: block;
+    box-shadow: 5px 5px 7px rgb(36, 24, 24)
+}
+
+#Max_es_Igor {
     float: left;
     max-width: 310px;
     margin: 25px;
@@ -142,17 +143,17 @@ a{
     border-radius: 15px;
 }
 
-img:hover{
-    transform: scale(1.1,1.1);
+img:hover {
+    transform: scale(1.1, 1.1);
 }
 
-.szoveg:hover{
-    transform: scale(1.01,1.01);
+.szoveg:hover {
+    transform: scale(1.01, 1.01);
 }
 
-#Beneath_the_Remains{
+#Beneath_the_Remains {
     float: right;
-     display: block;
+    display: block;
     border: 2px solid crimson;
     box-shadow: 5px 5px 7px crimson;
     border-radius: 15px;
@@ -160,7 +161,7 @@ img:hover{
     max-width: 450px;
 }
 
-#Roots{
+#Roots {
     float: left;
     border: 2px solid crimson;
     box-shadow: 5px 5px 7px crimson;
@@ -169,7 +170,7 @@ img:hover{
     max-width: 400px;
 }
 
-#sepultura_old{
+#sepultura_old {
     float: right;
     border: 2px solid crimson;
     box-shadow: 5px 5px 7px crimson;
@@ -178,21 +179,55 @@ img:hover{
     max-width: 400px;
 }
 
-#pozitiv_düh{
+#pozitiv_düh {
     border: 2px solid rgb(36, 24, 24);
     border-radius: 15px;
     margin-top: 30px;
-    padding:10px 60px 10px 60px;
-    background-color:rgb(101, 70, 70);
+    padding: 10px 60px 10px 60px;
+    background-color: rgb(101, 70, 70);
     display: block;
-    box-shadow: 5px 5px 7px rgb(36, 24, 24)
+    box-shadow: 5px 5px 7px rgb(36, 24, 24);
+    min-height: 300px;
+    margin-bottom: 30px;
 }
 
-#against{
+#against {
     float: left;
     border: 2px solid crimson;
     box-shadow: 5px 5px 7px crimson;
     border-radius: 15px;
     margin: 25px;
     max-width: 325px;
+}
+
+#sepultura_nalunk {
+    float: right;
+    border: 2px solid crimson;
+    box-shadow: 5px 5px 7px crimson;
+    border-radius: 15px;
+    margin: 25px;
+    max-width: 200px;
+}
+
+table,
+td,
+th {
+    border: 3px solid rgb(36, 24, 24);
+    border-collapse: collapse;
+    margin: auto;
+    font-size: 15pt;
+    background-color: rgb(101, 70, 70);
+    padding-right: 5px;
+    box-shadow: 5px 5px 7px rgb(36, 24, 24);
+    margin-bottom: 30px;
+}
+
+table {
+    margin-top: 20px;
+    margin: auto;
+    border: 4px solid rgb(36, 24, 24);
+}
+
+table:hover {
+    transform: scale(1.01, 1.01);
 }
