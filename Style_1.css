@@ -49,8 +49,11 @@ ul.menu {
     cursor: pointer;
 }
 
-.menu li:hover {
+.menu li a:hover{
     color: crimson;
+}
+
+.menu li:hover{
     transform: scale(1.1, 1.1);
 }
 
@@ -70,67 +73,20 @@ ul.menu {
 }
 
 a {
+    text-decoration: none;
     color: lightgreen;
 }
 
-#A_Sepultura_zenekar {
+.szoveg {
     border: 2px solid rgb(36, 24, 24);
     border-radius: 15px;
-    margin-top: 30px;
+    margin: 30px;
     padding: 10px 60px 10px 60px;
     background-color: rgb(101, 70, 70);
     display: block;
-    box-shadow: 5px 5px 7px rgb(36, 24, 24)
-}
-
-#Történelme {
-    border: 2px solid rgb(36, 24, 24);
-    border-radius: 15px;
-    margin-top: 30px;
-    padding: 10px 60px 10px 60px;
-    background-color: rgb(101, 70, 70);
-    display: block;
-    box-shadow: 5px 5px 7px rgb(36, 24, 24)
-}
-
-#Felemelkedés {
-    border: 2px solid rgb(36, 24, 24);
-    border-radius: 15px;
-    margin-top: 30px;
-    padding: 10px 60px 10px 60px;
-    background-color: rgb(101, 70, 70);
-    display: block;
-    box-shadow: 5px 5px 7px rgb(36, 24, 24)
-}
-
-#Zenei_kiserletek {
-    border: 2px solid rgb(36, 24, 24);
-    border-radius: 15px;
-    margin-top: 30px;
-    padding: 10px 60px 10px 60px;
-    background-color: rgb(101, 70, 70);
-    display: block;
-    box-shadow: 5px 5px 7px rgb(36, 24, 24)
-}
-
-#kaosz_es_ujrakezdes {
-    border: 2px solid rgb(36, 24, 24);
-    border-radius: 15px;
-    margin-top: 30px;
-    padding: 10px 60px 10px 60px;
-    background-color: rgb(101, 70, 70);
-    display: block;
-    box-shadow: 5px 5px 7px rgb(36, 24, 24)
-}
-
-#tuleles {
-    border: 2px solid rgb(36, 24, 24);
-    border-radius: 15px;
-    margin-top: 30px;
-    padding: 10px 60px 10px 60px;
-    background-color: rgb(101, 70, 70);
-    display: block;
-    box-shadow: 5px 5px 7px rgb(36, 24, 24)
+    box-shadow: 5px 5px 7px rgb(36, 24, 24);
+    overflow: auto;
+    
 }
 
 #Max_es_Igor {
@@ -158,7 +114,7 @@ img:hover {
     box-shadow: 5px 5px 7px crimson;
     border-radius: 15px;
     margin: 25px;
-    max-width: 450px;
+    
 }
 
 #Roots {
@@ -209,9 +165,7 @@ img:hover {
     max-width: 200px;
 }
 
-table,
-td,
-th {
+table, td, th {
     border: 3px solid rgb(36, 24, 24);
     border-collapse: collapse;
     margin: auto;
@@ -230,4 +184,26 @@ table {
 
 table:hover {
     transform: scale(1.01, 1.01);
+}
+
+.float_right{
+    float: right;
+    border: 2px solid crimson;
+    box-shadow: 5px 5px 7px crimson;
+    border-radius: 15px;
+    margin: 15px;
+    margin-right: 5px;
+}
+
+.float_left{
+    float: left;
+    border: 2px solid crimson;
+    box-shadow: 5px 5px 7px crimson;
+    border-radius: 15px;
+    margin: 15px;
+    margin-left: 5px;
+}
+
+#Morbid_visions, #Schizophrenia, #Beneath_the_remains{
+    width: 325px;
 }
