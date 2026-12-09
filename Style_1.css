@@ -5,6 +5,7 @@ body {
     color: rgb(237, 150, 150);
     max-width: 2000px;
     margin: auto;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
 h1,
@@ -86,6 +87,7 @@ a {
     display: block;
     box-shadow: 5px 5px 7px rgb(36, 24, 24);
     overflow: auto;
+    transition: 0.5s;
     
 }
 
@@ -114,6 +116,7 @@ img:hover {
     box-shadow: 5px 5px 7px crimson;
     border-radius: 15px;
     margin: 25px;
+    width: 450px;
     
 }
 
@@ -166,7 +169,7 @@ img:hover {
 }
 
 table, td, th {
-    border: 3px solid rgb(36, 24, 24);
+    border: 1px solid rgb(36, 24, 24);
     border-collapse: collapse;
     margin: auto;
     font-size: 15pt;
@@ -174,12 +177,13 @@ table, td, th {
     padding-right: 5px;
     box-shadow: 5px 5px 7px rgb(36, 24, 24);
     margin-bottom: 30px;
+    padding: 10px;
 }
 
 table {
     margin-top: 20px;
     margin: auto;
-    border: 4px solid rgb(36, 24, 24);
+    border: 1px solid rgb(36, 24, 24);
 }
 
 table:hover {
@@ -204,6 +208,10 @@ table:hover {
     margin-left: 5px;
 }
 
-#Morbid_visions_album, #Schizophrenia_album, #Beneath_the_remains_album, #Arise_album, #Chaos_AD_album, #Roots_album {
+#Morbid_visions_album, #Schizophrenia_album, #Beneath_the_remains_album, #Arise_album, #Chaos_AD_album, #Roots_album, #Against_album, #Nation_album, #Roorback_album, #Dante_XXI_album, #A-Lex_album, #Kairos_album, #The_Mediator_Between_Head_and_Hands_Must_Be_the_Heart_album {
     width: 325px;
+}
+
+img{
+    transition: 0.5s;
 }
