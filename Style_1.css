@@ -8,7 +8,8 @@ body {
     font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-h1, h2 {
+h1,
+h2 {
     text-decoration: underline;
     color: lightgreen;
     font-weight: bold;
@@ -49,11 +50,11 @@ ul.menu {
     cursor: pointer;
 }
 
-.menu li a:hover{
+.menu li a:hover {
     color: crimson;
 }
 
-.menu li:hover{
+.menu li:hover {
     transform: scale(1.1, 1.1);
 }
 
@@ -81,7 +82,7 @@ a {
     box-shadow: 5px 5px 7px rgb(36, 24, 24);
     overflow: auto;
     transition: 0.5s;
-    
+
 }
 
 #Max_es_Igor {
@@ -98,7 +99,7 @@ img:hover {
 
 
 #Beneath_the_Remains {
-    width: 450px; 
+    width: 450px;
 }
 
 #Roots {
@@ -130,7 +131,7 @@ img:hover {
 }
 
 
-.float_right{
+.float_right {
     float: right;
     border: 2px solid crimson;
     box-shadow: 5px 5px 7px crimson;
@@ -139,7 +140,7 @@ img:hover {
     margin-right: 5px;
 }
 
-.float_left{
+.float_left {
     float: left;
     border: 2px solid crimson;
     box-shadow: 5px 5px 7px crimson;
@@ -148,18 +149,217 @@ img:hover {
     margin-left: 5px;
 }
 
-#Morbid_visions_album, #Schizophrenia_album, #Beneath_the_remains_album, #Arise_album, #Chaos_AD_album, #Roots_album, #Against_album, #Nation_album, #Roorback_album, #Dante_XXI_album, #A-Lex_album, #Kairos_album, #The_Mediator_Between_Head_and_Hands_Must_Be_the_Heart_album, #Machine_Messiah_album, #Quadra_album {
+#Morbid_visions_album,
+#Schizophrenia_album,
+#Beneath_the_remains_album,
+#Arise_album,
+#Chaos_AD_album,
+#Roots_album,
+#Against_album,
+#Nation_album,
+#Roorback_album,
+#Dante_XXI_album,
+#A-Lex_album,
+#Kairos_album,
+#The_Mediator_Between_Head_and_Hands_Must_Be_the_Heart_album,
+#Machine_Messiah_album,
+#Quadra_album {
     width: 325px;
 }
 
-img{
+img {
     transition: 0.5s;
 }
 
-#home_gomb{
+#home_gomb {
     font-size: 24pt;
+    transition: 1s;
 }
 
-#home_gomb:hover{
-    transform: scale(0.1,0.1);
+#home_gomb:hover {
+    font-size: 30pt;
 }
+
+#Morbid_visions:hover {
+    h1 {
+        color: #C7CDD1;
+    }
+
+    p {
+        color: #aa2d2f;
+    }
+
+   
+
+    background-color: #1b0005;
+}
+
+#Schizophrenia:hover{
+    h1{
+        color: crimson;
+    }
+
+    p{
+        color: #050206;
+    }
+
+    background-color: #305eb5;
+}
+
+#Beneath_the_remains:hover{
+    h1{
+        color: #bf160e;
+    }
+
+    p{
+        color: #c1b796 ;
+    }
+
+    background-color: black;
+}
+
+#Arise:hover{
+    h1{
+        color: #e16025;
+    }
+
+    p{
+        color: #d58a31;
+    }
+
+    background-color: #28130a;
+}
+
+#Chaos_AD:hover{
+    h1{
+        color: #e1c85a;
+    }
+
+    p{
+        color: #f2f276;
+    }
+
+    background-color: #222b48;
+}
+
+#roots:hover{
+    h1{
+        color: #f1caaf
+    }
+
+    p{
+        color: #d73835;
+    }
+
+    background-color: #010404;
+}
+
+#Against:hover{
+    h1{
+        color: #e0d75e;
+    }
+
+    p{
+        color: #f8efcf;
+    }
+
+    background-color: #855143;
+}
+
+#Nation:hover{
+    h1{
+        color: #f4d674;
+    }
+
+    p{
+        color: black;
+    }
+
+    background-color: #f46c2d;
+}
+
+#Roorback:hover{
+    h1{
+        color: black;
+    }
+
+    p{
+        color: #6c3329;
+    }
+
+    background-color: #9da2be;
+}
+
+#Dante_XXI:hover{
+    h1{
+        color: #221a05;
+    }
+
+    p{
+        color: #85172a;
+    }
+
+    background-color: #9e742e;
+}
+
+#A-Lex:hover{
+    h1{
+        color: #983439;
+    }
+
+    p{
+        color: #d88554;
+    }
+
+    background-color: black;
+}
+
+#Kairos:hover{
+    h1{
+        color: #b1adac;
+    }
+
+    p{
+        color: #ebe3e8;
+    }
+
+    background-color: #4b443a;
+}
+
+#The_Mediator_Between_Head_and_Hands_Must_Be_the_Heart:hover{
+    h1{
+        color: #a3a689;
+    }
+
+    p{
+        color: #1a1916;
+    }
+
+    background-color: #8e8a58;
+}
+
+#Machine_Messiah:hover{
+    h1{
+        color: #748988;
+    }
+
+    p{
+        color: #9b9244;
+    }
+
+    background-color: #18599c;
+}
+
+#Quadra:hover{
+    h1{
+        color: #8c857a;
+    }
+
+    p{
+        color: #cdc9c1;
+    }
+
+    background-color: #212228;
+}
+
+/* box-shadow: 5px 5px 7px crimson */
